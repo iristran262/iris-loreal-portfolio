@@ -1,13 +1,7 @@
 // Local audio files are bundled in assets/audio/. Keep paths relative for GitHub Pages.
 window.PORTFOLIO_CONFIG = {
   "fields": {},
-  "order": [
-    "anessa",
-    "nurture",
-    "tiktok",
-    "b4t",
-    "orientation"
-  ],
+  "order": ["anessa", "b4t", "orientation", "nurture", "tiktok"],
   "hidden": [],
   "projects": [],
   "settings": {

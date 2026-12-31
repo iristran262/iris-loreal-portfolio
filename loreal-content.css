@@ -1,0 +1,7 @@
+/* Additional content only; original scrapbook styling stays intact. */
+.academic-notes { margin-top: 14px; display: grid; gap: 10px; font-size: .95em; line-height: 1.5; }
+.academic-notes p { margin: 0; padding: 0 0 9px; border-bottom: 1px dashed #b76b6b88; }
+.academic-notes strong { display: block; margin-bottom: 3px; color: var(--red); }
+#work .case-contributions { margin: 10px 0 0; padding-left: 1.3em; line-height: 1.5; }
+#work .case-contributions li + li { margin-top: 7px; }
+#work .compact-copy { min-width: 0; }
